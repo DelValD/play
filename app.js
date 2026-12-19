@@ -124,7 +124,7 @@
   $("#title").textContent = meta.title;
   $("#sub").textContent = meta.sub;
   $("#date").textContent = today.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
-  const mug = $("#mug"); mug.href = C.mugUrl[ed]; mug.textContent = meta.mug + " →";
+  const mug = $("#mug"); mug.href = C.mugUrl[ed]; mug.textContent = meta.mug + " →"; if (!C.mugUrl[ed]) mug.hidden = true;
 
   fetch(`/data/${ed}.json`).then((r) => r.json()).then((bank) => {
     const main = $("#cards");

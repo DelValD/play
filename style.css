@@ -2,6 +2,7 @@
 body[data-edition=cape]{--paper:#f3f6fa;--accent:#0b2545;--line:#cfd9e6}
 body[data-edition="19067"]{--paper:#f4f6f8;--accent:#012b53;--line:#cdd6e0}
 body[data-edition=philly]{--paper:#fbf6f2;--accent:#8c1c13;--line:#e6d3c8}
+body[data-edition=basketball]{--paper:#fbf5ec;--accent:#6b3410;--line:#e8d6bf}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Georgia,"Times New Roman",serif}
