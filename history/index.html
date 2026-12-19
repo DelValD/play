@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Trivia</title>
+<meta name="description" content="One trivia question a day. No sign-up.">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/data/history.json" as="fetch" crossorigin>
+</head>
+<body data-edition="history"><main>
+<header><h1 id="title"></h1><p id="sub"></p><p id="date"></p></header>
+<div id="stats" hidden></div>
+<div id="cards"></div>
+<button id="share" class="btn ghost" type="button" hidden>Share my result</button>
+<a id="mug" class="btn primary" href="#" target="_blank" rel="noopener"></a>
+<details id="secret-box" hidden><summary>Have the mug? Enter its secret word</summary>
+<form id="secret" hidden autocomplete="off"><input name="word" placeholder="Secret word" aria-label="Secret word"><button>Unlock</button><p class="hint"></p></form></details>
+<footer>New question every day at midnight, your time · <a href="/">More editions</a> · <a href="mailto:info@delvald.com">info@delvald.com</a><br>A DelVal project · delvald.com</footer>
+</main>
+<script src="/config.js"></script><script src="/app.js"></script>
+</body></html>
