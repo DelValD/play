@@ -143,7 +143,7 @@
     main.appendChild(first.el);
 
     const extra = (bank.thisday || []).find((x) => x.date === mmdd);
-    if (extra) main.appendChild(card(extra, "This day in Philly history", "thisday").el);
+    if (extra) main.appendChild(card(extra, "This day in Philadelphia history", "thisday").el);
 
     function addBonus() {
       const b = pick(bank.bonus || [], dayNo);
