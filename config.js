@@ -21,6 +21,6 @@ window.TRIVIA_CONFIG = {
     history: { title: "The Daily Mug", sub: "Today in History", mug: "Get The Daily Mug" },
     cape: { title: "Cape Cod Daily", sub: "One Cape question a day", mug: "Get the Cape Cod mug" },
     "19067": { title: "19067 Daily", sub: "Morrisville · Yardley · one question a day", mug: "Get the 19067 mug" },
-    philly: { title: "Philly Daily", sub: "Est. 1682 · one question a day", mug: "Get the Est. 1682 mug" },
+    philly: { title: "Philadelphia Daily", sub: "Est. 1682 · one question a day", mug: "Get the Est. 1682 mug" },
   },
 };
